@@ -52,13 +52,13 @@ sap.ui.define([
             const sPassenger = this.byId("passengerSearch")
                 .getValue()
                 .trim();
-            const sStatus = this.byId("statusSelect").getSelectedKey();
+            const sService = this.byId("serviceSelect").getSelectedKey();
             const sOrderBy = this.byId("sortSelect").getSelectedKey();
 
             const aFilters = [];
 
-            if (sStatus !== "All") {
-                aFilters.push("status eq '" + sStatus + "'");
+            if (sService !== "All") {
+                aFilters.push("serviceType eq '" + sService + "'");
             }
 
             if (sPassenger) {
