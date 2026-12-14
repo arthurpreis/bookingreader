@@ -43,7 +43,7 @@ sap.ui.define([
 
         onReset: function () {
             this.byId("passengerSearch").setValue("");
-            this.byId("statusSelect").setSelectedKey("All");
+            this.byId("serviceSelect").setSelectedKey("All");
             this.byId("sortSelect").setSelectedKey("bookingNo asc");
             this._applyServerQuery();
         },

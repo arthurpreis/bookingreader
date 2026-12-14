@@ -72,24 +72,31 @@
                             <ObjectIdentifier
                                 title="{bookingNo}"
                                 text="{}" />
-
-                            <Label text="Passenger" />
-                            <Text text="{passenger}" />
-
-                            <Label text="Travel status" />
-                            <Text text="{status}" />
-
-                            <Label text="Total price" />
-                            <ObjectNumber number="{amount}" unit="{currency}" />
-
-                            <Label text="Travel Number" />
-                            <Text text="{travel/travelNumber}" />
-
-                            <Label text="Travel Destination" />
-                            <Text text="{travel/destination}" />
-
-                            <Label text="Travel Status" />
-                            <Text text="{travel/status}" />
+                            <HBox >
+                                <Label class="sapUiSmallMargin" text="Passenger:" />
+                                <Text class="sapUiSmallMargin" text="{passenger}" />
+                            </HBox>
+                            <HBox >
+                                <Label class="sapUiSmallMargin" text="Travel status:  " />
+                                <Text class="sapUiSmallMargin" text="{status}" />
+                            </HBox>
+                            <HBox >
+                                <Label class="sapUiSmallMargin" text="Total price:  " />
+                                <ObjectNumber class="sapUiSmallMargin" number="{amount}" unit="{currency}" />
+                            </HBox>
+                            <HBox >
+                                <Label class="sapUiSmallMargin" text="Travel Number:  " />
+                                <Text class="sapUiSmallMargin" text="{travel/travelNumber}" />
+                            </HBox>
+                            <HBox >    
+                                <Label class="sapUiSmallMargin" text="Travel Destination:  " />
+                                <Text class="sapUiSmallMargin" text="{travel/destination}" />
+                            </HBox>
+                            <HBox >
+                                <Label class="sapUiSmallMargin" text="Travel Status:  " />
+                                <Text class="sapUiSmallMargin" text="{travel/status}" />
+                            </HBox>
+                            
                         </VBox>
                     </content>
                 </Panel>
