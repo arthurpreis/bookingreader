@@ -43,7 +43,8 @@
                     items="{
                         path: '/Bookings', 
                         parameters: {
-                            $orderby: 'bookingNo asc'
+                            $orderby: 'bookingNo asc',
+                            $expand: 'travel'
                         }
                         }">
 
@@ -81,9 +82,14 @@
                             <Label text="Total price" />
                             <ObjectNumber number="{amount}" unit="{currency}" />
 
-                            <Label text="Travel ID" />
-                            <Text text="{travel_ID}" />
+                            <Label text="Travel Number" />
+                            <Text text="{travel/travelNumber}" />
 
+                            <Label text="Travel Destination" />
+                            <Text text="{travel/destination}" />
+
+                            <Label text="Travel Status" />
+                            <Text text="{travel/status}" />
                         </VBox>
                     </content>
                 </Panel>
